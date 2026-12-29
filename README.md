@@ -2,8 +2,8 @@
 
 Lumotion 自媒体全流程工作台 · 官方安装包和补丁下载
 
-- **首次安装：** [下载完整 Windows x64 安装包（0.2.2）](https://github.com/fytionk/Lumotion-Releases/releases/download/v0.2.2/Lumotion-Universal-0.2.2-b1e30a4-Windows-x64-Setup.exe)，安装后再运行最新更新补丁。
-- **已安装用户：** [下载最新版更新补丁](https://github.com/fytionk/Lumotion-Releases/releases/latest)，关闭 Lumotion 后运行 `Update.exe`。更新后可在「设置 → 关于 → 检查更新」在线获取后续小补丁。
+- **首次安装：** [下载完整 Windows x64 安装包（0.2.2）](https://github.com/fytionk/Lumotion-Releases/releases/download/v0.2.2/Lumotion-Universal-0.2.2-b1e30a4-Windows-x64-Setup.exe)，首次安装完成后，[运行一次最新更新补丁](https://github.com/fytionk/Lumotion-Releases/releases/latest) 即可。
+- **后续更新：** 在 Lumotion 内打开「设置 → 关于 → 检查更新」即可获取新版本。
 - [查看所有历史版本](https://github.com/fytionk/Lumotion-Releases/releases)
 
 Windows x64，首次使用需要向发行者获取机器码激活码。本仓库仅分发正式安装包和补丁，不包含项目源码。
